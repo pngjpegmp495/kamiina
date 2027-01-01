@@ -1,0 +1,6 @@
+{
+  "name": "Kamiina 2D-simulaattori",
+  "description": "Tekninen 2D-kamiinasimulaattori numeerisella virtaus-, lämpö- ja palamiskemialaskennalla sekä säädettävällä arinalla, ilmaluukulla, vinolevyllä ja siirrettävällä piipulla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
